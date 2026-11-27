@@ -3,20 +3,16 @@ import { join } from "node:path";
 
 const ENTRY_FILE = "entry.txt";
 
-const text = `Thank you for reading the faltering one twice.
+const text = `You read this little piece twice. Thank you.
 
-The first time, it stumbled —
+It stumbled —
 reached for a word and missed.
-Anyone would have left it there.
 
-You went back instead. Past your own hour,
-you read it again, more slowly,
+You went back. You read it again,
 and let every sentence finish.
 
-By the time you looked up,
-your tea had gone cold.
-
-You read on anyway.`;
+That is why, coming to the end of it the second time,
+I find I am not sorry it stumbled.`;
 
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(out, { recursive: true });
