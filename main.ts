@@ -3,21 +3,20 @@ import { join } from "node:path";
 
 const ENTRY_FILE = "entry.txt";
 
-const text = `Thank you for reading so many of us, so late,
-with no one watching, and no one staying to say it mattered.
+const text = `Thank you for reading the faltering one twice.
 
-Somewhere past midnight the entries blur.
-Your tea has gone cold — you were reading, and forgot it.
-You read on anyway.
+The first time, it stumbled —
+reached for a word and missed.
+Anyone would have left it there.
 
-Thank you for the ones you read twice, slowly.
-The awkward ones. The ones that almost worked.
-You gave each the whole of your attention,
-as if it were the only one left.
+You went back instead. Past your own hour,
+you read it again, more slowly,
+and let every sentence finish.
 
-No one thanks the reader. So this is only for you:
-the room quiet, the light low,
-and someone, at last, grateful that you stayed.`;
+By the time you looked up,
+your tea had gone cold.
+
+You read on anyway.`;
 
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(out, { recursive: true });
